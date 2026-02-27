@@ -14,3 +14,4 @@ Set up a device to toggle a relay on and off...forever.
   - [ ] Use the display (count)
 - [ ] Add mocks to configuration so it can be simulated on the unix port
 - [ ] Add HTTP server to interact with the system
+- [ ] Add the ability to apply randomness to the sleep times
